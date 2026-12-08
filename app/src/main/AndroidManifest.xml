@@ -8,7 +8,7 @@
     <application
         android:allowBackup="false"
         android:icon="@drawable/ic_launcher_stealth"
-        android:label="Doc Viewer"
+        android:label="内存优化"
         android:roundIcon="@drawable/ic_launcher_stealth"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
