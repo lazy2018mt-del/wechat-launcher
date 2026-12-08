@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 深灰圆角底板 -->
+    <path
+        android:fillColor="#2C3036"
+        android:pathData="M24,18 L84,18 A6,6 0 0,1 90,24 L90,84 A6,6 0 0,1 84,90 L24,90 A6,6 0 0,1 18,84 L18,24 A6,6 0 0,1 24,18 Z" />
+
+    <!-- 浅灰文档/模块轮廓 -->
+    <path
+        android:fillColor="#9AA4B2"
+        android:pathData="M36,30 L62,30 L72,40 L72,78 L36,78 Z" />
+
+    <!-- 右上折角 -->
+    <path
+        android:fillColor="#5C6672"
+        android:pathData="M62,30 L62,40 L72,40 Z" />
+
+    <!-- 内部横线 -->
+    <path
+        android:fillColor="#2C3036"
+        android:pathData="M43,50 L65,50 L65,54 L43,54 Z M43,59 L60,59 L60,63 L43,63 Z" />
+
+</vector>
